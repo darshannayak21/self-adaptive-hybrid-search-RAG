@@ -1,0 +1,9 @@
+langchain==0.1.20
+langchain-community==0.0.38
+chromadb==0.4.24
+sentence-transformers==2.7.0
+pymupdf==1.24.2
+meilisearch==0.31.0
+transformers==4.40.0
+torch
+google-generativeai==0.5.0

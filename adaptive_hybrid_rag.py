@@ -26,7 +26,7 @@ class Config:
     """Configuration for Self-Adaptive Hybrid RAG"""
     
     # API Keys
-    GEMINI_API_KEY = "AIzaSyBH8SsbIJnGhgkdnfVan_7EmC1BiPIhutg"
+    GEMINI_API_KEY = ""
     
     # Paths
     BASE_DIR = Path(__file__).parent
@@ -657,3 +657,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
